@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-11-22T09:01:55.744753+00:00",
-  "total_entries": 24675,
+  "last_updated": "2026-11-29T09:38:36.367439+00:00",
+  "total_entries": 24676,
   "chunk_count": 124,
   "chunks": [
     {
@@ -621,7 +621,7 @@
     {
       "file": "data/chunks/chunk_123.json",
       "start": 24600,
-      "count": 75
+      "count": 76
     }
   ],
   "sources": {
@@ -651,7 +651,7 @@
     },
     "edge_policies": {
       "ok": true,
-      "count": 805
+      "count": 806
     },
     "chrome_policies": {
       "ok": true,
@@ -666,5 +666,5 @@
       "count": 0
     }
   },
-  "index_size_kb": 88895
+  "index_size_kb": 88887
 }
