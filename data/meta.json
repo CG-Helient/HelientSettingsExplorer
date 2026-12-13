@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-06T09:39:26.012654+00:00",
+  "last_updated": "2026-12-13T15:13:34.375511+00:00",
   "total_entries": 24681,
   "chunk_count": 124,
   "chunks": [
@@ -666,5 +666,5 @@
       "count": 0
     }
   },
-  "index_size_kb": 88964
+  "index_size_kb": 89498
 }
